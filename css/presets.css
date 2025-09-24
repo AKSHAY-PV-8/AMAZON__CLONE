@@ -1,0 +1,48 @@
+@font-face {
+    font-family: 'regular';
+    src: url('/assets/AmazonUIFont-amazonember_rg-cc7ebaa05a2cd3b02c0929ac0475a44ab30b7efa._V2_\ \(1\).woff2');
+}
+@font-face {
+    font-family: 'bold';
+    src: url('/assets/AmazonEmber_Bd.ttf');
+}
+@font-face {
+    font-family: 'small';
+    src: url('/assets/Dv1WQ5DdeMS5qP7.woff2');
+
+}
+
+
+
+* {
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    font-size: 14px;
+    border: 0;
+}
+
+body,p,ul,li,a {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+
+}
+
+p,a,li,span,select,ul,button,div {
+
+    font-family: "regular";
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "bold";
+    font-weight: normal !important;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+}
